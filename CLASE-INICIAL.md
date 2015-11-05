@@ -7,6 +7,10 @@ Son aplicaciones del Software que nos permite visualizar archivos y sitios de In
 Escribimos Hola Mundo  
 Ctrl+s para guardar.  
 Indicarle que es HTML5 poniendo en la primera linea   
-<!DOCTYPE html>
+<!DOCTYPE html>  
 Ahora ponemos las etiquetas de html escribiendo html +tabulador    
 <html></html>  
+Entre estas etiquetas pondremos  
+<head></head>	
+	
+<body></body>
