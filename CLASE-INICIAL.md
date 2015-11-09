@@ -5,10 +5,10 @@ Son aplicaciones del Software que nos permite visualizar archivos y sitios de In
 # Crear un archivo con extensión .html  
 
 Escribimos Hola Mundo  
-Ctrl+s para guardar.  
+**Ctrl s** para guardar.  
 Indicarle que es HTML5 poniendo en la primera linea   
-<!DOCTYPE html>  
-Ahora ponemos las etiquetas de html escribiendo html +tabulador    
+**<!DOCTYPE html>**  
+Ahora ponemos las etiquetas de html escribiendo **html tabulador**    
 <html></html>  
 Entre estas etiquetas pondremos  
 <head>
