@@ -9,10 +9,8 @@ Escribimos Hola Mundo
 Indicarle que es HTML5 poniendo en la primera linea   
 **<!DOCTYPE html>**  
 Ahora ponemos las etiquetas de html escribiendo **html tabulador**    
-<html></html>  
+**<html></html>**  
 Entre estas etiquetas pondremos  
-<head>
-</head>	
+**<head>  </head>**	
 	
-<body>
-</body>
+**<body>  </body>**
