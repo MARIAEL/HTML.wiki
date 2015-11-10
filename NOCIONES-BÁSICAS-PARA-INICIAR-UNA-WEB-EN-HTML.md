@@ -24,7 +24,7 @@ El lenguaje de marcas más extendido es el HTML (HyperText Markup Language, leng
 
 Los lenguajes de marcado suelen confundirse con lenguajes de programación. Sin embargo, no son lo mismo, ya que el lenguaje de marcado no tiene funciones aritméticas o variables, como sí poseen los lenguajes de programación. Históricamente, el marcado se usaba y se usa en la industria editorial y de la comunicación, así como entre autores, editores e impresores.  
 
-El lenguaje de programación se caracteriza por poseer estas tres características:   
+El lenguaje de programación se caracteriza por poseer estos tres elementos:    
 variables  
 condiciones  
 repeticiones  
