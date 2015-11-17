@@ -37,7 +37,7 @@ repeticiones
 hace que podamos utilizar caracteres especiales como la ñ, acentos, etc.  
 
 
-**lang="es"  
+**lang="es"**  
 Es para programar en español. Lo ponemos en el head.  
 
 ![](http://grabilla.com/05b09-4bd7f97d-3346-4c98-aaee-77df3be505ce.png)
