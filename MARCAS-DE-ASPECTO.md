@@ -21,7 +21,7 @@ Texto borrado.
 ```html
 <del>Texto borrado</del>
 ```
-##dfn
+##def
 Definición. 
 ```html
 <def>Definición</def>
